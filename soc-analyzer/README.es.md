@@ -718,7 +718,7 @@ de texto. Se crea solo la primera vez que ejecutás la aplicación.
 
 ```yaml
 organizacion: NovaBank Corp
-analista: Eduardo Perez
+analista: Nombre Apellido
 identificador_informe: IR-2026-0001
 version_informe: v1
 clasificacion_tlp: AMBER+STRICT

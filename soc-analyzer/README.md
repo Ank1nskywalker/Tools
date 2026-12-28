@@ -484,7 +484,7 @@ Parameters live in `config.yaml`, commented and editable with any text editor. I
 
 ```yaml
 organizacion: NovaBank Corp          # organization name
-analista: Eduardo Perez              # analyst name
+analista: Analyst Name               # analyst name
 identificador_informe: IR-2026-0001  # report ID
 version_informe: v1
 clasificacion_tlp: AMBER+STRICT
