@@ -1,0 +1,29 @@
+# Credentials and local secrets
+.env
+.env.local
+*.key
+*.pem
+
+# Generated output and caches
+output/
+cache/
+config.yaml
+/informe_incidente.pdf
+/informe_incidente.html
+/informe_incidente.md
+
+# Backups
+*.respaldo
+*.respaldo-*
+*.backup-*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
