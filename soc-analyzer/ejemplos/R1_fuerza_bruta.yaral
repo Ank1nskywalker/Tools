@@ -91,7 +91,7 @@
 rule soc_analyzer_r1_fuerza_bruta_con_acceso_exitoso {
 
   meta:
-    author                 = "Eduardo Perez - Incident Response Engineer"
+    author                 = "Analyst Name - Incident Response Engineer"
     description            = "Autenticaciones fallidas sucesivas desde una misma direccion de origen en 10 minutos, seguidas de un acceso exitoso desde esa misma direccion"
     rule_id                = "SOC-ANALYZER-R1"
     reference              = "IR-2026-0001"
